@@ -1,0 +1,3 @@
+-r requirements-demo.txt
+chromadb==1.4.1
+sentence-transformers==5.1.2

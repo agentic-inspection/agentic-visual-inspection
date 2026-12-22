@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" font-family="Noto Sans CJK KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+<title>질의 유형별 검색 적중률  ·  Hit Rate@5</title>
+<rect x="0" y="0" width="900" height="234" rx="14" fill="#F7FAFC"/>
+<text x="26" y="40" font-size="23" fill="#172F47" font-weight="700" text-anchor="start">질의 유형별 검색 적중률  ·  Hit Rate@5</text>
+<text x="270" y="78" font-size="17" fill="#526981" font-weight="600" text-anchor="start">직접 묘사</text>
+<text x="578" y="78" font-size="17" fill="#526981" font-weight="600" text-anchor="start">암시적 질의</text>
+<text x="26" y="113" font-size="17" fill="#172F47" font-weight="600" text-anchor="start">Nomic</text>
+<rect x="270" y="100" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="270" y="100" width="32.6" height="13" rx="4" fill="#3462AE"/>
+<text x="559" y="113" font-size="18" fill="#3462AE" font-weight="700" text-anchor="end">15.9%</text>
+<rect x="578" y="100" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="578" y="100" width="19.5" height="13" rx="4" fill="#3462AE"/>
+<text x="867" y="113" font-size="18" fill="#3462AE" font-weight="700" text-anchor="end">9.5%</text>
+<text x="26" y="156" font-size="17" fill="#172F47" font-weight="600" text-anchor="start">mE5</text>
+<rect x="270" y="143" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="270" y="143" width="185.5" height="13" rx="4" fill="#007766"/>
+<text x="559" y="156" font-size="18" fill="#007766" font-weight="700" text-anchor="end">90.5%</text>
+<rect x="578" y="143" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="578" y="143" width="122.4" height="13" rx="4" fill="#3462AE"/>
+<text x="867" y="156" font-size="18" fill="#3462AE" font-weight="700" text-anchor="end">59.7%</text>
+<text x="26" y="199" font-size="17" fill="#172F47" font-weight="600" text-anchor="start">BGE-M3</text>
+<rect x="270" y="186" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="270" y="186" width="176.7" height="13" rx="4" fill="#3462AE"/>
+<text x="559" y="199" font-size="18" fill="#3462AE" font-weight="700" text-anchor="end">86.2%</text>
+<rect x="578" y="186" width="205" height="13" rx="4" fill="#E3EAF1"/>
+<rect x="578" y="186" width="138.4" height="13" rx="4" fill="#007766"/>
+<text x="867" y="199" font-size="18" fill="#007766" font-weight="700" text-anchor="end">67.5%</text>
+</svg>

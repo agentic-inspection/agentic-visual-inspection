@@ -1,0 +1,7 @@
+[
+  {"id":"QC-01","category":"hazelnut","defect_type":"cut","doc_type":"quality_standard","text":"* **Critical:**\n - 기준: 길이 10 px 이상\n - 조치: 해당 샘플을 별도로 표시하고 품질 담당자에게 검토를 요청한다.\n* **Minor:**\n - 기준: 길이 10 px 미만\n - 조치: 표면 손상 크기를 기록하고 재검사한다."},
+  {"id":"PROC-01","category":"hazelnut","defect_type":"cut","doc_type":"process_manual","text":"연관 설비 명칭: 이송 가이드 A\n## 불량 발생 물리적 메커니즘\n가이드 간격이 좁아지면 제품이 가장자리에 닿을 수 있다.\n이송 중 접촉이 지속되면 표면에 선형 절상이 생길 수 있다."},
+  {"id":"LOG-01","category":"hazelnut","defect_type":"cut","doc_type":"history_log","text":"2026-01-08 이송 가이드 A 점검 기록\n가이드 간격 측정 완료. 재검사 대기 중."},
+  {"id":"LOG-02","category":"hazelnut","defect_type":"stain","doc_type":"history_log","text":"2026-02-05 포장대 오염 점검 기록\n표면 얼룩 관련 검토 완료."},
+  {"id":"SOP-01","category":"hazelnut","defect_type":"cut","doc_type":"engineer_guide","text":"연관 불량 유형: cut\n해당 확정 원인일 때 적용: 이송 가이드 A의 간격 이상이 확인된 경우\n1. 검사 대상과 기록을 대조한다.\n2. 담당자에게 점검을 요청한다.\n3. 점검 결과를 기록한다.\n4. 재검사 결과를 품질 담당자가 확인한다."}
+]

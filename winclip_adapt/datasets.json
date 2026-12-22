@@ -1,0 +1,112 @@
+{
+ "_doc": "WinCLIP 검사 데이터셋·카테고리 설정. 새 데이터셋/카테고리는 여기에 추가하고 build_memories.py로 메모리를 만든다.",
+ "default_dataset": "visa",
+ "datasets": {
+  "visa": {
+   "data_root": "/opt/agentic-visual-inspection/external/VisA_pytorch/1cls",
+   "layout": "{data_root}/{category}/{split}/{good|bad}/*.JPG, GT {data_root}/{category}/ground_truth/bad/*.png",
+   "classifier": {
+    "type": "clip_prototype",
+    "code": "../category_cls/clip_category.py",
+    "store": "../category_cls/visa12_store.pt",
+    "unknown_threshold": 0.9,
+    "_doc": "1116/category_cls/clip_category.py 사본 + VisA 12개 등록 저장소. 최고 코사인 < unknown_threshold 이면 unknown → 패널에서 사용자가 카테고리 선택 (운영 prototype_store.pt는 쓰지 않음)"
+   },
+   "memory": {
+    "general": "train 정상 전부",
+    "seed": {
+     "normals": 30,
+     "defects": 3,
+     "pool_train_normals": 90,
+     "rng_seed": 0
+    }
+   },
+   "categories": {
+    "candle": {
+     "object_name": "candle",
+     "eval_mask_size": [
+      292,
+      321
+     ]
+    },
+    "capsules": {
+     "object_name": "capsules",
+     "eval_mask_size": [
+      250,
+      375
+     ]
+    },
+    "cashew": {
+     "object_name": "cashew",
+     "eval_mask_size": [
+      294,
+      318
+     ]
+    },
+    "chewinggum": {
+     "object_name": "chewing gum",
+     "eval_mask_size": [
+      280,
+      336
+     ]
+    },
+    "fryum": {
+     "object_name": "fryum",
+     "eval_mask_size": [
+      250,
+      375
+     ]
+    },
+    "macaroni1": {
+     "object_name": "macaroni",
+     "eval_mask_size": [
+      250,
+      375
+     ]
+    },
+    "macaroni2": {
+     "object_name": "macaroni",
+     "eval_mask_size": [
+      250,
+      375
+     ]
+    },
+    "pcb1": {
+     "object_name": "printed circuit board",
+     "eval_mask_size": [
+      268,
+      351
+     ]
+    },
+    "pcb2": {
+     "object_name": "printed circuit board",
+     "eval_mask_size": [
+      268,
+      351
+     ]
+    },
+    "pcb3": {
+     "object_name": "printed circuit board",
+     "eval_mask_size": [
+      240,
+      390
+     ]
+    },
+    "pcb4": {
+     "object_name": "printed circuit board",
+     "eval_mask_size": [
+      276,
+      340
+     ]
+    },
+    "pipe_fryum": {
+     "object_name": "pipe fryum",
+     "eval_mask_size": [
+      288,
+      325
+     ]
+    }
+   }
+  }
+ }
+}
