@@ -6,7 +6,7 @@
 
 2025년 9월 시작 · Python · LangGraph · Streamlit · ChromaDB
 
-[실험 결과](#실험과-설계-선택) · [데모 실행 방법](DEMO.md) · [분류 및 분할 영상](demo/record_1.mp4) · [적응형 검사 영상](demo/record_2.mp4) · [추가 시연 영상](demo/record_3.mp4)
+[Live Demo (접근 권한 필요)](https://agentic-visual-inspection.streamlit.app/) · [실험 결과](#실험과-설계-선택) · [데모 실행 방법](DEMO.md) · [분류 및 분할 영상](demo/record_1.mp4) · [적응형 검사 영상](demo/record_2.mp4) · [추가 시연 영상](demo/record_3.mp4)
 
 > 트러블슈팅 평가에서 필터 없는 단일 LLM 대비 1216의 답변 F1은 **0.563 → 0.9490**, 자동 SOP 검사 통과 건수는 **0/49 → 49/49**로 늘었습니다.
 
